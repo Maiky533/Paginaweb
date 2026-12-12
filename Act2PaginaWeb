@@ -16,7 +16,7 @@
         }
 
         .contenedor {
-            background-color: Blue;
+            background-color: Green;
             padding: 30px;
             border-radius: 15px;
             max-width: 600px;
