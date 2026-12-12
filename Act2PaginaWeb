@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primera página web</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf2f8;
+            text-align: center;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .contenedor {
+            background-color: Blue;
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        h1 {
+            color: #1769aa;
+        }
+
+        p {
+            font-size: 18px;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+        <h1> Página web</h1>
+
+        <h2>Mis datos personales</h2>
+
+        <p><strong>Nombre:</strong> Mendoza Parra Vania Renata</p>
+        <p><strong>Grupo:</strong> 3EM</p>
+        <p><strong>Especialidad:</strong> Programacion</p>
+
+        <h2>Caracteristicas de  GitHub</h2>
+
+        <p>
+1. Almacenamiento: permite guardar proyectos y archivos en internet.
+2. Trabajo en equipo: varias personas pueden colaborar en un mismo proyecto.
+3. Control de versiones: registra los cambios realizados en los archivos.
+4. Repositorios: permite organizar y administrar los proyectos.
+5. Compartir proyectos: facilita mostrar y compartir trabajos con otras personas.
+6. Publicación de páginas web: permite crear y publicar sitios web mediante GitHub Pages.
+        </p>
+
+        <p>
+            La página fue creada como parte de una práctica
+            de publicación de sitios web.
+        </p>
+    </div>
+
+</body>
+</html>
+
+
